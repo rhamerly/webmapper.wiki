@@ -1,0 +1,3 @@
+Webmapper queries your web browsing history and turns it into a graphical layout.  This is, obviously, the central feature of the product.  Webmapper saves a cache of this information on your computer to reduce load-times by up to 10x.
+
+Webmapper does not share any of this information with anyone, including the developer.  Webmapper does not transmit this information over the Internet.  What starts in your browser stays in your browser.
